@@ -1,0 +1,19 @@
+{
+  "ram": 96,
+  "flash": 64,
+  "page": 16,
+  "regs": {
+    "pageA": 0,
+    "pageB": 0,
+    "irqA": 1,
+    "irqB": 1,
+    "eventA": 31,
+    "eventB": 81
+  },
+  "clear": [
+    "irqA"
+  ],
+  "sector": 32,
+  "storageType": "nor",
+  "retainRamBytes": 0
+}

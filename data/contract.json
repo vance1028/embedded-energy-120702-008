@@ -1,0 +1,40 @@
+{
+  "bus": {
+    "capacityTransactions": 6,
+    "window": [
+      24,
+      39
+    ],
+    "readStatusAndData": 4,
+    "calibrationRead": 5
+  },
+  "old": {
+    "readClears": true,
+    "pages": [
+      0,
+      1
+    ],
+    "eventWidth": 4
+  },
+  "modern": {
+    "queueSize": 3,
+    "pages": [
+      0,
+      1,
+      2
+    ]
+  },
+  "reference": {
+    "valid": [
+      25,
+      36
+    ],
+    "temperature": [
+      20,
+      23
+    ]
+  },
+  "measurement": {
+    "acceptPartial": true
+  }
+}

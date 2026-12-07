@@ -1,0 +1,84 @@
+{
+  "events": [
+    {
+      "at": 5,
+      "device": "A",
+      "fields": {
+        "page": 0,
+        "irq": 1,
+        "event": 31
+      }
+    },
+    {
+      "at": 12,
+      "device": "B",
+      "fields": {
+        "page": 1,
+        "irq": 1,
+        "event": 81
+      }
+    },
+    {
+      "at": 21,
+      "device": "A",
+      "fields": {
+        "page": 1,
+        "event": 32
+      }
+    },
+    {
+      "at": 27,
+      "device": "reference",
+      "fields": {
+        "valid": true,
+        "value": 21
+      }
+    },
+    {
+      "at": 31,
+      "device": "A",
+      "fields": {
+        "irq": 0,
+        "event": 33
+      }
+    },
+    {
+      "at": 36,
+      "device": "B",
+      "fields": {
+        "queued": [
+          81,
+          82
+        ]
+      }
+    },
+    {
+      "at": 40,
+      "device": "bus",
+      "fields": {
+        "reset": true,
+        "pageA": 0
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "observe",
+      "at": 23,
+      "event": 32,
+      "allowsGap": true
+    },
+    {
+      "id": "cal",
+      "at": 25,
+      "device": "A",
+      "maxTime": 36
+    },
+    {
+      "id": "read-next",
+      "at": 39,
+      "event": 32,
+      "needsCalibration": true
+    }
+  ]
+}

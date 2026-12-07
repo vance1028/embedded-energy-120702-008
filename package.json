@@ -1,0 +1,13 @@
+{
+  "name": "i2c-banked-event-read",
+  "version": "0.1.0",
+  "engines": {
+    "node": "22.14.0"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "board": "node bench/board.mjs",
+    "test": "node --test"
+  }
+}
