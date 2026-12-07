@@ -8,7 +8,11 @@
     "irqA": 1,
     "irqB": 1,
     "eventA": 31,
-    "eventB": 81
+    "eventB": 81,
+    "qlenB": 0,
+    "qB0": 0,
+    "qB1": 0,
+    "qB2": 0
   },
   "clear": [
     "irqA"

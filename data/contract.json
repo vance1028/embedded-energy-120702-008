@@ -8,6 +8,16 @@
     "readStatusAndData": 4,
     "calibrationRead": 5
   },
+  "devices": {
+    "A": {
+      "ramBase": 0,
+      "windowBytes": 16
+    },
+    "B": {
+      "ramBase": 32,
+      "windowBytes": 16
+    }
+  },
   "old": {
     "readClears": true,
     "pages": [
